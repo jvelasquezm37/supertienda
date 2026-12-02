@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Catálogo{% endblock %}
+
+{% block eyebrow %}Catálogo{% endblock %}
+{% block page_title %}Nuestros productos{% endblock %}
+{% block page_subtitle %}Encuentra marca, presentación y precio de todo lo que tenemos para ti.{% endblock %}
+
+{% block content %}
+<div class="container page-body">
+
+  {% if productos %}
+  <div class="toolbar">
+    <label class="search">
+      <svg class="icon"><use href="#i-search"/></svg>
+      <input type="search" placeholder="Buscar por nombre, marca o código…" data-search aria-label="Buscar productos">
+    </label>
+    <span class="count-chip">Mostrando <b data-count>{{ productos|length }}</b> de {{ productos|length }} productos</span>
+  </div>
+
+  <div class="products">
+    {% for p in productos %}
+    <article class="product{% if not p.activo %} is-off{% endif %}" data-item="{{ p.codigo }} {{ p.nombre }} {{ p.marca }} {{ p.presentacion }}">
+      <div class="product-media">
+        {% if p.imagen %}
+          <img src="{{ p.imagen.url }}" alt="{{ p.nombre }}" loading="lazy">
+        {% else %}
+          <span class="product-initial" aria-hidden="true">{{ p.nombre|first }}</span>
+        {% endif %}
+        <span class="product-code">{{ p.codigo }}</span>
+      </div>
+      <div class="product-body">
+        <span class="product-brand">{{ p.marca }}</span>
+        <h3 class="product-name">{{ p.nombre }}</h3>
+        <p class="product-pres">{{ p.presentacion }}</p>
+        <div class="product-foot">
+          <span class="price">Q{{ p.precio_venta|floatformat:2 }}</span>
+          {% if p.activo %}
+            <span class="tag tag-ok">Disponible</span>
+          {% else %}
+            <span class="tag tag-off">No disponible</span>
+          {% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <div class="empty" data-empty hidden style="margin-top:22px">
+    <svg class="icon"><use href="#i-search"/></svg>
+    <h3>No encontramos productos con esa búsqueda</h3>
+    <p>Prueba con otro nombre, marca o código.</p>
+  </div>
+
+  {% else %}
+  <div class="empty">
+    <svg class="icon"><use href="#i-package"/></svg>
+    <h3>El catálogo está vacío por ahora</h3>
+    <p>Pronto agregaremos productos. ¡Vuelve a visitarnos!</p>
+    <a class="btn btn-primary" href="{% url 'inicio' %}">Volver al inicio</a>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

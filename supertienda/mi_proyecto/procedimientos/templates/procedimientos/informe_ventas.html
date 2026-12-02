@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Informe de ventas</title>
+<style>
+    @page {
+        size: letter;
+        margin: 1.5cm 1.5cm 2cm 1.5cm;
+        @frame footer_frame {
+            -pdf-frame-content: footer_content;
+            left: 1.5cm; width: 18.5cm; top: 26cm; height: 1cm;
+        }
+    }
+    body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt; color: #222222; }
+    h1 { font-size: 20pt; margin: 0; color: #1f3a5f; }
+    .sub { font-size: 9pt; color: #666666; }
+    .encabezado { width: 100%; border-bottom: 2px solid #1f3a5f; padding-bottom: 6px; }
+    .derecha { text-align: right; }
+    .centro { text-align: center; }
+    .listado { width: 100%; margin-top: 16px; border-collapse: collapse; }
+    .listado th { background-color: #1f3a5f; color: #ffffff; font-size: 9pt; padding: 5px; border: 1px solid #1f3a5f; }
+    .listado td { padding: 5px; border: 1px solid #bbbbbb; font-size: 9pt; }
+    .total td { font-weight: bold; background-color: #eef2f7; }
+    #footer_content { text-align: center; font-size: 8pt; color: #666666; }
+</style>
+</head>
+<body>
+
+    <table class="encabezado">
+        <tr>
+            <td>
+                <h1>SUPERTIENDA</h1>
+                <span class="sub">Informe de ventas</span>
+            </td>
+            <td class="derecha">
+                <span class="sub">Generado el {% now "d/m/Y H:i" %}</span><br />
+                <span class="sub">Ventas incluidas: {{ cantidad }}</span>
+            </td>
+        </tr>
+    </table>
+
+    <table class="listado">
+        <thead>
+            <tr>
+                <th width="8%">Venta</th>
+                <th width="16%">Fecha y hora</th>
+                <th width="27%">Cliente</th>
+                <th width="27%">Vendedor</th>
+                <th width="8%">Items</th>
+                <th width="14%">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for v in ventas %}
+            <tr>
+                <td class="centro">{{ v.pk }}</td>
+                <td>{{ v.fecha|date:"d/m/Y H:i" }}</td>
+                <td>{{ v.cliente.nombres }} {{ v.cliente.apellidos }}</td>
+                <td>{{ v.vendedor.nombres }} {{ v.vendedor.apellidos }}</td>
+                <td class="centro">{{ v.detalles.all|length }}</td>
+                <td class="derecha">Q {{ v.total|floatformat:2 }}</td>
+            </tr>
+            {% endfor %}
+            <tr class="total">
+                <td colspan="5" class="derecha">TOTAL GENERAL</td>
+                <td class="derecha">Q {{ total_general|floatformat:2 }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div id="footer_content">
+        Pagina <pdf:pagenumber> de <pdf:pagecount>
+    </div>
+
+</body>
+</html>

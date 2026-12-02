@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Enviar comentario{% endblock %}
+
+{% block eyebrow %}Tu opinión cuenta{% endblock %}
+{% block page_title %}Envíanos tu comentario{% endblock %}
+{% block page_subtitle %}Cuéntanos qué te pareció la tienda. Tu mensaje será revisado antes de publicarse.{% endblock %}
+
+{% block content %}
+<div class="container page-body">
+
+  {% if mensaje %}
+  <div class="alert alert-error" role="alert">
+    <svg class="icon"><use href="#i-alert"/></svg>
+    <span>{{ mensaje }}</span>
+  </div>
+  {% endif %}
+
+  <div class="form-layout">
+    <form class="card form-card" method="post" action="{% url 'agregar_comentario' %}" novalidate>
+      {% csrf_token %}
+
+      <div class="field">
+        <label for="nombre">Nombre <span>(opcional)</span></label>
+        <input type="text" id="nombre" name="nombre" maxlength="100"
+               placeholder="¿Cómo te llamas?" autocomplete="name"
+               value="{{ request.POST.nombre }}">
+      </div>
+
+      <div class="field">
+        <label for="contenido">Comentario</label>
+        <textarea id="contenido" name="contenido" required maxlength="1000"
+                  placeholder="Escribe aquí tu opinión, sugerencia o felicitación…"
+                  data-counter="#contador">{{ request.POST.contenido }}</textarea>
+        <p class="hint"><span id="contador">0</span> / 1000</p>
+      </div>
+
+      <button class="btn btn-primary" type="submit">
+        <svg class="icon"><use href="#i-send"/></svg>Enviar comentario
+      </button>
+    </form>
+
+    <aside class="card side-card">
+      <h3>Antes de enviar</h3>
+      <ul>
+        <li><svg class="icon"><use href="#i-check"/></svg><span>Tu comentario se publica una vez que lo revisamos.</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg><span>Puedes dejar el nombre en blanco y aparecerás como “Anónimo”.</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg><span>Cuéntanos qué te gustó y qué podemos mejorar.</span></li>
+      </ul>
+      <a class="btn btn-light" style="margin-top:22px" href="{% url 'comentarios' %}">Ver comentarios publicados</a>
+    </aside>
+  </div>
+</div>
+{% endblock %}

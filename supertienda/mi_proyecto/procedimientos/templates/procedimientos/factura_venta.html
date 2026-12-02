@@ -1,0 +1,109 @@
+{% load tz %}<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Factura de venta No. {{ venta.pk }}</title>
+<style>
+    @page {
+        size: letter;
+        margin: 1.5cm 1.5cm 2cm 1.5cm;
+        @frame footer_frame {
+            -pdf-frame-content: footer_content;
+            left: 1.5cm; width: 18.5cm; top: 26cm; height: 1cm;
+        }
+    }
+    body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt; color: #222222; }
+    h1 { font-size: 20pt; margin: 0; color: #1f3a5f; }
+    h2 { font-size: 11pt; margin: 0 0 4px 0; color: #1f3a5f; }
+    .sub { font-size: 9pt; color: #666666; }
+    .encabezado { width: 100%; border-bottom: 2px solid #1f3a5f; padding-bottom: 6px; }
+    .derecha { text-align: right; }
+    .centro { text-align: center; }
+    .datos { width: 100%; margin-top: 14px; }
+    .datos td { vertical-align: top; padding: 0 8px 0 0; }
+    .caja { border: 1px solid #bbbbbb; padding: 6px 8px; }
+    .caja p { margin: 2px 0; }
+    .detalle { width: 100%; margin-top: 16px; border-collapse: collapse; }
+    .detalle th { background-color: #1f3a5f; color: #ffffff; font-size: 9pt; padding: 5px; border: 1px solid #1f3a5f; }
+    .detalle td { padding: 5px; border: 1px solid #bbbbbb; }
+    .total td { font-weight: bold; background-color: #eef2f7; }
+    #footer_content { text-align: center; font-size: 8pt; color: #666666; }
+</style>
+</head>
+<body>
+
+    <table class="encabezado">
+        <tr>
+            <td>
+                <h1>SUPERTIENDA</h1>
+                <span class="sub">Factura de venta</span>
+            </td>
+            <td class="derecha">
+                <h2>Venta No. {{ venta.pk }}</h2>
+                <span class="sub">Fecha: {{ venta.fecha|date:"d/m/Y" }}</span><br />
+                <span class="sub">Hora: {{ venta.fecha|date:"H:i:s" }}</span>
+            </td>
+        </tr>
+    </table>
+
+    <table class="datos">
+        <tr>
+            <td width="50%">
+                <div class="caja">
+                    <h2>Cliente</h2>
+                    <p><b>Nombre:</b> {{ venta.cliente.nombres }} {{ venta.cliente.apellidos }}</p>
+                    <p><b>DPI:</b> {{ venta.cliente.dpi }}</p>
+                    <p><b>Telefonos:</b> {{ venta.cliente.telefonos }}</p>
+                    {% if venta.cliente.email %}<p><b>Email:</b> {{ venta.cliente.email }}</p>{% endif %}
+                    <p><b>Direccion:</b> {{ venta.cliente.direccion }}</p>
+                </div>
+            </td>
+            <td width="50%">
+                <div class="caja">
+                    <h2>Vendedor</h2>
+                    <p><b>Nombre:</b> {{ venta.vendedor.nombres }} {{ venta.vendedor.apellidos }}</p>
+                    <p><b>DPI:</b> {{ venta.vendedor.dpi }}</p>
+                    <p><b>Telefonos:</b> {{ venta.vendedor.telefonos }}</p>
+                    {% if venta.vendedor.email %}<p><b>Email:</b> {{ venta.vendedor.email }}</p>{% endif %}
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <table class="detalle">
+        <thead>
+            <tr>
+                <th width="8%">No.</th>
+                <th width="42%">Producto</th>
+                <th width="12%">Cantidad</th>
+                <th width="19%">Precio unitario</th>
+                <th width="19%">Subtotal</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for d in detalles %}
+            <tr>
+                <td class="centro">{{ forloop.counter }}</td>
+                <td>{{ d.producto.nombre }}{% if d.producto.presentacion %} - {{ d.producto.presentacion }}{% endif %}</td>
+                <td class="centro">{{ d.cantidad }}</td>
+                <td class="derecha">Q {{ d.precio_actual|floatformat:2 }}</td>
+                <td class="derecha">Q {{ d.subtotal|floatformat:2 }}</td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="5" class="centro">Esta venta no tiene productos registrados.</td>
+            </tr>
+            {% endfor %}
+            <tr class="total">
+                <td colspan="4" class="derecha">TOTAL DE LA VENTA</td>
+                <td class="derecha">Q {{ total|floatformat:2 }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div id="footer_content">
+        Documento generado el {% now "d/m/Y H:i" %} &nbsp;|&nbsp; Pagina <pdf:pagenumber> de <pdf:pagecount>
+    </div>
+
+</body>
+</html>

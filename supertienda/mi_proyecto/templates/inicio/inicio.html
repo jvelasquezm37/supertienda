@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block hero %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Tu tienda de confianza</span>
+      <h1>Todo lo que necesitas, <span class="grad">al mejor precio</span>.</h1>
+      <p class="lead">
+        Explora nuestro catálogo de productos, lee lo que opinan otros clientes
+        y cuéntanos cómo fue tu experiencia.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-light btn-lg" href="{% url 'lista_productos' %}">
+          Ver catálogo <svg class="icon"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="{% url 'agregar_comentario' %}">Enviar un comentario</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="glass">
+        <div class="glass-row">
+          <span class="ico"><svg class="icon"><use href="#i-shield"/></svg></span>
+          <div><strong>Productos de calidad</strong><small>Seleccionados para tu hogar</small></div>
+        </div>
+        <div class="glass-row">
+          <span class="ico"><svg class="icon"><use href="#i-tag"/></svg></span>
+          <div><strong>Precios accesibles</strong><small>Ahorra en cada compra</small></div>
+        </div>
+        <div class="glass-row">
+          <span class="ico"><svg class="icon"><use href="#i-heart"/></svg></span>
+          <div><strong>Atención cercana</strong><small>Tu opinión nos importa</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Explora el sitio</span>
+      <h2>Encuentra lo que buscas en un clic</h2>
+      <p>Todo nuestro contenido público está a un paso. El personal autorizado puede entrar al sitio administrativo.</p>
+    </div>
+
+    <div class="grid grid-4">
+      <a class="card link-card" href="{% url 'lista_productos' %}">
+        <span class="ico"><svg class="icon"><use href="#i-grid"/></svg></span>
+        <h3>Catálogo de productos</h3>
+        <p>Conoce todos nuestros productos con su marca, presentación y precio.</p>
+        <span class="go">Ver catálogo <svg class="icon"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <a class="card link-card" href="{% url 'comentarios' %}">
+        <span class="ico"><svg class="icon"><use href="#i-chat"/></svg></span>
+        <h3>Comentarios</h3>
+        <p>Lee las opiniones de las personas que ya nos visitaron.</p>
+        <span class="go">Leer comentarios <svg class="icon"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <a class="card link-card" href="{% url 'agregar_comentario' %}">
+        <span class="ico"><svg class="icon"><use href="#i-edit"/></svg></span>
+        <h3>Envía tu comentario</h3>
+        <p>Cuéntanos qué te pareció la tienda. Lo revisamos y lo publicamos.</p>
+        <span class="go">Escribir ahora <svg class="icon"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <a class="card link-card dark" href="{% url 'admin:index' %}">
+        <span class="ico"><svg class="icon"><use href="#i-lock"/></svg></span>
+        <h3>Sitio administrativo</h3>
+        <p>Acceso exclusivo para el personal: inventario, personas y ventas.</p>
+        <span class="go">Iniciar sesión <svg class="icon"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+{# EDITAR: los datos de abajo son de ejemplo; cámbialos por los reales de la tienda #}
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Visítanos</span>
+      <h2>Información de la tienda</h2>
+    </div>
+
+    <div class="grid grid-3">
+      <div class="card info-card">
+        <span class="ico"><svg class="icon"><use href="#i-clock"/></svg></span>
+        <div>
+          <h3>Horario de atención</h3>
+          <p>Lunes a sábado<br>8:00 a.m. – 7:00 p.m.</p>
+        </div>
+      </div>
+      <div class="card info-card">
+        <span class="ico"><svg class="icon"><use href="#i-pin"/></svg></span>
+        <div>
+          <h3>Ubicación</h3>
+          <p>Avenida Principal 1-23, Zona 1<br>Guatemala</p>
+        </div>
+      </div>
+      <div class="card info-card">
+        <span class="ico"><svg class="icon"><use href="#i-phone"/></svg></span>
+        <div>
+          <h3>Contacto</h3>
+          <p>(+502) 0000-0000<br>contacto@supertienda.com</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>¿Ya nos visitaste? Cuéntanos tu experiencia</h2>
+        <p>Tu opinión nos ayuda a mejorar cada día. Solo toma un minuto.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-light btn-lg" href="{% url 'agregar_comentario' %}">Enviar comentario</a>
+        <a class="btn btn-ghost btn-lg" href="{% url 'comentarios' %}">Ver comentarios</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

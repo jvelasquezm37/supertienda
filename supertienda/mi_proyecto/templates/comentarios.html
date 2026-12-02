@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Comentarios{% endblock %}
+
+{% block eyebrow %}Opiniones{% endblock %}
+{% block page_title %}Lo que dicen nuestros clientes{% endblock %}
+{% block page_subtitle %}Comentarios reales de personas que nos visitaron. Gracias por ayudarnos a mejorar.{% endblock %}
+
+{% block content %}
+<div class="container page-body">
+  <div class="page-actions">
+    <span class="count-chip"><b>{{ comentarios|length }}</b> comentario{{ comentarios|length|pluralize }} publicado{{ comentarios|length|pluralize }}</span>
+    <a class="btn btn-primary" href="{% url 'agregar_comentario' %}">
+      <svg class="icon"><use href="#i-edit"/></svg>Escribir un comentario
+    </a>
+  </div>
+
+  {% if comentarios %}
+  <div class="comments">
+    {% for c in comentarios %}
+    <article class="card comment">
+      <span class="quote" aria-hidden="true">“</span>
+      <p>{{ c.contenido }}</p>
+      <div class="comment-author">
+        <span class="avatar" aria-hidden="true">{{ c.nombre|default:"Anónimo"|first|upper }}</span>
+        <div>
+          <strong>{{ c.nombre|default:"Anónimo" }}</strong>
+          <small>{{ c.fecha|date:"d/m/Y" }}</small>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty">
+    <svg class="icon"><use href="#i-chat"/></svg>
+    <h3>Aún no hay comentarios publicados</h3>
+    <p>Sé la primera persona en contarnos tu experiencia.</p>
+    <a class="btn btn-primary" href="{% url 'agregar_comentario' %}">Escribir un comentario</a>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

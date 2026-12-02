@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+requests = "*"
+psycopg2-binary = "*"
+python-decouple = "*"
+python-dotenv = "*"
+lxml = "==6.2.0"
+xhtml2pdf = "*"
+django-admin-interface = "*"
+django = "*"
+dj-database-url = "*"
+whitenoise = "*"
+gunicorn = "*"
+
+[dev-packages]
+pytest = "*"
+
+[requires]
+python_version = "3.14"

@@ -1,0 +1,3562 @@
+[
+ {
+  "model": "inventario.producto",
+  "pk": 1,
+  "fields": {
+   "codigo": "PRD-001",
+   "nombre": "Arroz blanco",
+   "marca": "Gallo",
+   "presentacion": "Bolsa 2 lb",
+   "costo_compra": "6.50",
+   "precio_venta": "8.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 2,
+  "fields": {
+   "codigo": "PRD-002",
+   "nombre": "Frijol negro",
+   "marca": "Ducal",
+   "presentacion": "Bolsa 1 lb",
+   "costo_compra": "5.00",
+   "precio_venta": "7.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 3,
+  "fields": {
+   "codigo": "PRD-003",
+   "nombre": "Azúcar",
+   "marca": "Pantaleón",
+   "presentacion": "Bolsa 5 lb",
+   "costo_compra": "17.00",
+   "precio_venta": "21.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 4,
+  "fields": {
+   "codigo": "PRD-004",
+   "nombre": "Sal",
+   "marca": "Sal Marina",
+   "presentacion": "Bolsa 1 lb",
+   "costo_compra": "2.00",
+   "precio_venta": "3.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 5,
+  "fields": {
+   "codigo": "PRD-005",
+   "nombre": "Aceite vegetal",
+   "marca": "Ideal",
+   "presentacion": "Botella 900 ml",
+   "costo_compra": "16.00",
+   "precio_venta": "21.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 6,
+  "fields": {
+   "codigo": "PRD-006",
+   "nombre": "Harina de trigo",
+   "marca": "Selecta",
+   "presentacion": "Bolsa 2 lb",
+   "costo_compra": "7.00",
+   "precio_venta": "9.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 7,
+  "fields": {
+   "codigo": "PRD-007",
+   "nombre": "Café molido",
+   "marca": "Cafetal",
+   "presentacion": "Bolsa 1 lb",
+   "costo_compra": "24.00",
+   "precio_venta": "32.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 8,
+  "fields": {
+   "codigo": "PRD-008",
+   "nombre": "Leche entera",
+   "marca": "Foremost",
+   "presentacion": "Caja 1 litro",
+   "costo_compra": "8.00",
+   "precio_venta": "11.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 9,
+  "fields": {
+   "codigo": "PRD-009",
+   "nombre": "Huevos",
+   "marca": "Granja Sol",
+   "presentacion": "Cartón 30 unidades",
+   "costo_compra": "38.00",
+   "precio_venta": "48.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 10,
+  "fields": {
+   "codigo": "PRD-010",
+   "nombre": "Pan de caja",
+   "marca": "Bimbo",
+   "presentacion": "Bolsa 600 g",
+   "costo_compra": "15.00",
+   "precio_venta": "19.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 11,
+  "fields": {
+   "codigo": "PRD-011",
+   "nombre": "Atún en agua",
+   "marca": "Calvo",
+   "presentacion": "Lata 140 g",
+   "costo_compra": "8.50",
+   "precio_venta": "11.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 12,
+  "fields": {
+   "codigo": "PRD-012",
+   "nombre": "Sardinas en tomate",
+   "marca": "San José",
+   "presentacion": "Lata 155 g",
+   "costo_compra": "6.00",
+   "precio_venta": "8.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 13,
+  "fields": {
+   "codigo": "PRD-013",
+   "nombre": "Pasta espagueti",
+   "marca": "Splendor",
+   "presentacion": "Bolsa 400 g",
+   "costo_compra": "4.50",
+   "precio_venta": "6.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 14,
+  "fields": {
+   "codigo": "PRD-014",
+   "nombre": "Salsa de tomate",
+   "marca": "Del Monte",
+   "presentacion": "Botella 400 g",
+   "costo_compra": "7.00",
+   "precio_venta": "9.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 15,
+  "fields": {
+   "codigo": "PRD-015",
+   "nombre": "Mayonesa",
+   "marca": "Hellmann's",
+   "presentacion": "Frasco 440 g",
+   "costo_compra": "17.00",
+   "precio_venta": "22.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 16,
+  "fields": {
+   "codigo": "PRD-016",
+   "nombre": "Galletas de vainilla",
+   "marca": "Gamesa",
+   "presentacion": "Paquete 6 unidades",
+   "costo_compra": "9.00",
+   "precio_venta": "12.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 17,
+  "fields": {
+   "codigo": "PRD-017",
+   "nombre": "Gaseosa cola",
+   "marca": "Coca-Cola",
+   "presentacion": "Botella 2.5 litros",
+   "costo_compra": "14.00",
+   "precio_venta": "18.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 18,
+  "fields": {
+   "codigo": "PRD-018",
+   "nombre": "Agua pura",
+   "marca": "Salvavidas",
+   "presentacion": "Botella 600 ml",
+   "costo_compra": "3.00",
+   "precio_venta": "5.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 19,
+  "fields": {
+   "codigo": "PRD-019",
+   "nombre": "Jugo de naranja",
+   "marca": "Del Valle",
+   "presentacion": "Caja 1 litro",
+   "costo_compra": "10.00",
+   "precio_venta": "13.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 20,
+  "fields": {
+   "codigo": "PRD-020",
+   "nombre": "Cerveza lager",
+   "marca": "Gallo",
+   "presentacion": "Lata 355 ml",
+   "costo_compra": "7.50",
+   "precio_venta": "10.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 21,
+  "fields": {
+   "codigo": "PRD-021",
+   "nombre": "Jabón de baño",
+   "marca": "Dove",
+   "presentacion": "Barra 90 g",
+   "costo_compra": "6.00",
+   "precio_venta": "8.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 22,
+  "fields": {
+   "codigo": "PRD-022",
+   "nombre": "Shampoo",
+   "marca": "Pantene",
+   "presentacion": "Botella 400 ml",
+   "costo_compra": "27.00",
+   "precio_venta": "36.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 23,
+  "fields": {
+   "codigo": "PRD-023",
+   "nombre": "Pasta dental",
+   "marca": "Colgate",
+   "presentacion": "Tubo 100 ml",
+   "costo_compra": "11.00",
+   "precio_venta": "15.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 24,
+  "fields": {
+   "codigo": "PRD-024",
+   "nombre": "Papel higiénico",
+   "marca": "Suave",
+   "presentacion": "Paquete 4 rollos",
+   "costo_compra": "12.00",
+   "precio_venta": "16.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 25,
+  "fields": {
+   "codigo": "PRD-025",
+   "nombre": "Detergente en polvo",
+   "marca": "Ariel",
+   "presentacion": "Bolsa 1 kg",
+   "costo_compra": "19.00",
+   "precio_venta": "25.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 26,
+  "fields": {
+   "codigo": "PRD-026",
+   "nombre": "Cloro",
+   "marca": "Clorox",
+   "presentacion": "Botella 1 litro",
+   "costo_compra": "8.00",
+   "precio_venta": "11.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 27,
+  "fields": {
+   "codigo": "PRD-027",
+   "nombre": "Suavizante de telas",
+   "marca": "Downy",
+   "presentacion": "Botella 800 ml",
+   "costo_compra": "17.00",
+   "precio_venta": "23.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 28,
+  "fields": {
+   "codigo": "PRD-028",
+   "nombre": "Servilletas",
+   "marca": "Scott",
+   "presentacion": "Paquete 200 unidades",
+   "costo_compra": "7.00",
+   "precio_venta": "10.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 29,
+  "fields": {
+   "codigo": "PRD-029",
+   "nombre": "Cereal de maíz",
+   "marca": "Kellogg's",
+   "presentacion": "Caja 500 g",
+   "costo_compra": "26.00",
+   "precio_venta": "34.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 30,
+  "fields": {
+   "codigo": "PRD-030",
+   "nombre": "Avena en hojuelas",
+   "marca": "Quaker",
+   "presentacion": "Bolsa 400 g",
+   "costo_compra": "9.00",
+   "precio_venta": "12.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 31,
+  "fields": {
+   "codigo": "PRD-031",
+   "nombre": "Queso fresco",
+   "marca": "Lácteos Alta",
+   "presentacion": "Libra",
+   "costo_compra": "16.00",
+   "precio_venta": "22.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 32,
+  "fields": {
+   "codigo": "PRD-032",
+   "nombre": "Mantequilla",
+   "marca": "Dos Pinos",
+   "presentacion": "Barra 225 g",
+   "costo_compra": "13.00",
+   "precio_venta": "17.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 33,
+  "fields": {
+   "codigo": "PRD-033",
+   "nombre": "Salchichas",
+   "marca": "Toledo",
+   "presentacion": "Paquete 8 unidades",
+   "costo_compra": "14.00",
+   "precio_venta": "19.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 34,
+  "fields": {
+   "codigo": "PRD-034",
+   "nombre": "Jamón de pavo",
+   "marca": "Toledo",
+   "presentacion": "Paquete 227 g",
+   "costo_compra": "13.00",
+   "precio_venta": "18.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 35,
+  "fields": {
+   "codigo": "PRD-035",
+   "nombre": "Sopa instantánea",
+   "marca": "Maruchan",
+   "presentacion": "Vaso 64 g",
+   "costo_compra": "4.00",
+   "precio_venta": "6.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 36,
+  "fields": {
+   "codigo": "PRD-036",
+   "nombre": "Chocolate en barra",
+   "marca": "Abuelita",
+   "presentacion": "Paquete 90 g",
+   "costo_compra": "11.00",
+   "precio_venta": "15.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 37,
+  "fields": {
+   "codigo": "PRD-037",
+   "nombre": "Fideos para sopa",
+   "marca": "Splendor",
+   "presentacion": "Bolsa 200 g",
+   "costo_compra": "2.50",
+   "precio_venta": "4.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 38,
+  "fields": {
+   "codigo": "PRD-038",
+   "nombre": "Consomé de pollo",
+   "marca": "Maggi",
+   "presentacion": "Caja 12 cubos",
+   "costo_compra": "10.00",
+   "precio_venta": "13.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 39,
+  "fields": {
+   "codigo": "PRD-039",
+   "nombre": "Mermelada de fresa",
+   "marca": "Smucker's",
+   "presentacion": "Frasco 340 g",
+   "costo_compra": "14.00",
+   "precio_venta": "19.00",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "inventario.producto",
+  "pk": 40,
+  "fields": {
+   "codigo": "PRD-040",
+   "nombre": "Snack de queso",
+   "marca": "Diana",
+   "presentacion": "Bolsa 100 g",
+   "costo_compra": "5.00",
+   "precio_venta": "7.50",
+   "activo": true,
+   "imagen": ""
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 1,
+  "fields": {
+   "dpi": "2000000007919",
+   "nombres": "Juan José",
+   "apellidos": "Chen Morales",
+   "telefonos": "4328-3286",
+   "email": "juan.chen0@correo.com",
+   "direccion": "12a. calle 4-87, Aldea Chamil, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 2,
+  "fields": {
+   "dpi": "2000000112648",
+   "nombres": "Lucía Ingrid",
+   "apellidos": "Xol López",
+   "telefonos": "4195-4582",
+   "email": "lucia.xol1@correo.com",
+   "direccion": "4a. calle 17-78, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 3,
+  "fields": {
+   "dpi": "2000000217377",
+   "nombres": "Mario Jorge",
+   "apellidos": "Pacay Maquín",
+   "telefonos": "5325-8359",
+   "email": "mario.pacay2@correo.com",
+   "direccion": "10a. calle 9-1, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 4,
+  "fields": {
+   "dpi": "2000000322106",
+   "nombres": "Andrea Mónica",
+   "apellidos": "Morales González",
+   "telefonos": "4881-6514",
+   "email": "andrea.morales3@correo.com",
+   "direccion": "2a. calle 3-49, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 5,
+  "fields": {
+   "dpi": "2000000426835",
+   "nombres": "Henry Henry",
+   "apellidos": "Ical Morales",
+   "telefonos": "4847-8527",
+   "email": "henry.ical4@correo.com",
+   "direccion": "9a. calle 4-49, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 6,
+  "fields": {
+   "dpi": "2000000531564",
+   "nombres": "Mirna Patricia",
+   "apellidos": "Cucul Maquín",
+   "telefonos": "5691-4150",
+   "email": "mirna.cucul5@correo.com",
+   "direccion": "12a. calle 3-6, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 7,
+  "fields": {
+   "dpi": "2000000636293",
+   "nombres": "Oscar Carlos",
+   "apellidos": "Bol Ramírez",
+   "telefonos": "4489-5554",
+   "email": "oscar.bol6@correo.com",
+   "direccion": "8a. calle 12-21, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 8,
+  "fields": {
+   "dpi": "2000000741022",
+   "nombres": "Elena Karla",
+   "apellidos": "Tut Morales",
+   "telefonos": "4723-3803",
+   "email": "elena.tut7@correo.com",
+   "direccion": "9a. calle 8-21, Colonia Santa Cruz, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 9,
+  "fields": {
+   "dpi": "2000000845751",
+   "nombres": "Byron Edwin",
+   "apellidos": "Yat Maquín",
+   "telefonos": "4801-6313",
+   "email": "byron.yat8@correo.com",
+   "direccion": "1a. calle 8-5, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 10,
+  "fields": {
+   "dpi": "2000000950480",
+   "nombres": "Julia Silvia",
+   "apellidos": "Pérez Martínez",
+   "telefonos": "5317-9179",
+   "email": "julia.perez9@correo.com",
+   "direccion": "7a. calle 15-19, Barrio San Marcos, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 11,
+  "fields": {
+   "dpi": "2000001055209",
+   "nombres": "Pedro Marvin",
+   "apellidos": "Chen Coy",
+   "telefonos": "5864-8019",
+   "email": "pedro.chen10@correo.com",
+   "direccion": "10a. calle 13-47, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 12,
+  "fields": {
+   "dpi": "2000001159938",
+   "nombres": "Carmen Lesbia",
+   "apellidos": "Pop Pérez",
+   "telefonos": "4981-2796",
+   "email": "carmen.pop11@correo.com",
+   "direccion": "3a. calle 6-88, Colonia Los Cedros, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 13,
+  "fields": {
+   "dpi": "2000001264667",
+   "nombres": "Fernando Carlos",
+   "apellidos": "Caal Caal",
+   "telefonos": "5641-5119",
+   "email": "fernando.caal12@correo.com",
+   "direccion": "9a. calle 1-88, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 14,
+  "fields": {
+   "dpi": "2000001369396",
+   "nombres": "Mirna Silvia",
+   "apellidos": "Rax Maquín",
+   "telefonos": "5214-5808",
+   "email": "mirna.rax13@correo.com",
+   "direccion": "7a. calle 6-59, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 15,
+  "fields": {
+   "dpi": "2000001474125",
+   "nombres": "Edwin Hugo",
+   "apellidos": "Rax Rodríguez",
+   "telefonos": "4991-5889",
+   "email": "edwin.rax14@correo.com",
+   "direccion": "11a. calle 17-78, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 16,
+  "fields": {
+   "dpi": "2000001578854",
+   "nombres": "Carmen Elena",
+   "apellidos": "Rax Rodríguez",
+   "telefonos": "4713-6310",
+   "email": "carmen.rax15@correo.com",
+   "direccion": "8a. calle 1-15, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 17,
+  "fields": {
+   "dpi": "2000001683583",
+   "nombres": "Oscar Marvin",
+   "apellidos": "López Ramírez",
+   "telefonos": "4187-8962",
+   "email": "oscar.lopez16@correo.com",
+   "direccion": "2a. calle 18-99, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 18,
+  "fields": {
+   "dpi": "2000001788312",
+   "nombres": "Carmen Wendy",
+   "apellidos": "Coy Rodríguez",
+   "telefonos": "5640-7932",
+   "email": "carmen.coy17@correo.com",
+   "direccion": "4a. calle 18-97, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 19,
+  "fields": {
+   "dpi": "2000001893041",
+   "nombres": "Oscar Byron",
+   "apellidos": "Tut Maquín",
+   "telefonos": "5548-9479",
+   "email": "oscar.tut18@correo.com",
+   "direccion": "8a. calle 4-32, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 20,
+  "fields": {
+   "dpi": "2000001997770",
+   "nombres": "Lucía Mónica",
+   "apellidos": "García Sacul",
+   "telefonos": "4702-4608",
+   "email": "lucia.garcia19@correo.com",
+   "direccion": "1a. calle 3-91, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 21,
+  "fields": {
+   "dpi": "2000002102499",
+   "nombres": "Marvin Carlos",
+   "apellidos": "Ac López",
+   "telefonos": "5172-9423",
+   "email": "marvin.ac20@correo.com",
+   "direccion": "4a. calle 9-86, Colonia Santa Cruz, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 22,
+  "fields": {
+   "dpi": "2000002207228",
+   "nombres": "Karla Mirna",
+   "apellidos": "González Chen",
+   "telefonos": "5348-8749",
+   "email": "karla.gonzalez21@correo.com",
+   "direccion": "7a. calle 7-13, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 23,
+  "fields": {
+   "dpi": "2000002311957",
+   "nombres": "Selvin Henry",
+   "apellidos": "Xol Xol",
+   "telefonos": "5984-1887",
+   "email": "selvin.xol22@correo.com",
+   "direccion": "11a. calle 4-8, Colonia Los Cedros, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 24,
+  "fields": {
+   "dpi": "2000002416686",
+   "nombres": "Mónica Rosa",
+   "apellidos": "Ramírez Martínez",
+   "telefonos": "4649-8350",
+   "email": "monica.ramirez23@correo.com",
+   "direccion": "3a. calle 14-24, Barrio San Marcos, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 25,
+  "fields": {
+   "dpi": "2000002521415",
+   "nombres": "Erick Marvin",
+   "apellidos": "Bol Yat",
+   "telefonos": "4553-2604",
+   "email": "erick.bol24@correo.com",
+   "direccion": "1a. calle 18-2, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 26,
+  "fields": {
+   "dpi": "2000002626144",
+   "nombres": "Gloria Sandra",
+   "apellidos": "Xol Pop",
+   "telefonos": "5318-7570",
+   "email": "gloria.xol25@correo.com",
+   "direccion": "1a. calle 6-49, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 27,
+  "fields": {
+   "dpi": "2000002730873",
+   "nombres": "Byron Edwin",
+   "apellidos": "Yat Quej",
+   "telefonos": "5392-7930",
+   "email": "byron.yat26@correo.com",
+   "direccion": "12a. calle 18-85, Colonia Santa Cruz, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 28,
+  "fields": {
+   "dpi": "2000002835602",
+   "nombres": "Carmen Karla",
+   "apellidos": "Castillo Martínez",
+   "telefonos": "4693-9883",
+   "email": "carmen.castillo27@correo.com",
+   "direccion": "1a. calle 11-8, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 29,
+  "fields": {
+   "dpi": "2000002940331",
+   "nombres": "Rodrigo Walter",
+   "apellidos": "Cú Yat",
+   "telefonos": "4158-9320",
+   "email": "rodrigo.cu28@correo.com",
+   "direccion": "2a. calle 6-9, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 30,
+  "fields": {
+   "dpi": "2000003045060",
+   "nombres": "Lucía Gloria",
+   "apellidos": "Caal Hernández",
+   "telefonos": "4692-1651",
+   "email": "lucia.caal29@correo.com",
+   "direccion": "10a. calle 3-54, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 31,
+  "fields": {
+   "dpi": "2000003149789",
+   "nombres": "Rodrigo Hugo",
+   "apellidos": "Cruz Yat",
+   "telefonos": "5309-6147",
+   "email": "rodrigo.cruz30@correo.com",
+   "direccion": "4a. calle 9-51, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 32,
+  "fields": {
+   "dpi": "2000003254518",
+   "nombres": "Patricia Claudia",
+   "apellidos": "Cruz Yat",
+   "telefonos": "4109-8508",
+   "email": "patricia.cruz31@correo.com",
+   "direccion": "10a. calle 19-13, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 33,
+  "fields": {
+   "dpi": "2000003359247",
+   "nombres": "Mario Jorge",
+   "apellidos": "Cú Morales",
+   "telefonos": "4457-2127",
+   "email": "mario.cu32@correo.com",
+   "direccion": "4a. calle 12-37, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 34,
+  "fields": {
+   "dpi": "2000003463976",
+   "nombres": "Claudia Mirna",
+   "apellidos": "Pacay Castillo",
+   "telefonos": "4783-5905",
+   "email": "claudia.pacay33@correo.com",
+   "direccion": "11a. calle 4-18, Barrio San Marcos, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 35,
+  "fields": {
+   "dpi": "2000003568705",
+   "nombres": "Juan Juan",
+   "apellidos": "Chen Coy",
+   "telefonos": "4378-5616",
+   "email": "juan.chen34@correo.com",
+   "direccion": "10a. calle 7-92, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 36,
+  "fields": {
+   "dpi": "2000003673434",
+   "nombres": "Karla Silvia",
+   "apellidos": "Cú Pop",
+   "telefonos": "5966-1832",
+   "email": "karla.cu35@correo.com",
+   "direccion": "2a. calle 14-36, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 37,
+  "fields": {
+   "dpi": "2000003778163",
+   "nombres": "José Víctor",
+   "apellidos": "Rax González",
+   "telefonos": "5265-8239",
+   "email": "jose.rax36@correo.com",
+   "direccion": "9a. calle 14-72, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 38,
+  "fields": {
+   "dpi": "2000003882892",
+   "nombres": "Rosa Lucía",
+   "apellidos": "Ac Pacay",
+   "telefonos": "4658-1590",
+   "email": "rosa.ac37@correo.com",
+   "direccion": "6a. calle 19-71, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 39,
+  "fields": {
+   "dpi": "2000003987621",
+   "nombres": "Selvin Pedro",
+   "apellidos": "López Castillo",
+   "telefonos": "5915-1653",
+   "email": "selvin.lopez38@correo.com",
+   "direccion": "6a. calle 7-88, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.cliente",
+  "pk": 40,
+  "fields": {
+   "dpi": "2000004092350",
+   "nombres": "Rosa Elena",
+   "apellidos": "Rax Coy",
+   "telefonos": "5735-3532",
+   "email": "rosa.rax39@correo.com",
+   "direccion": "4a. calle 6-23, Colonia Los Cedros, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 1,
+  "fields": {
+   "dpi": "2000000015838",
+   "nombres": "José Miguel",
+   "apellidos": "Chen Yat",
+   "telefonos": "5901-7745",
+   "email": "jose.chen0@correo.com",
+   "direccion": "11a. calle 8-35, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 2,
+  "fields": {
+   "dpi": "2000000120567",
+   "nombres": "Rosa Julia",
+   "apellidos": "Bol López",
+   "telefonos": "5327-4269",
+   "email": "rosa.bol1@correo.com",
+   "direccion": "8a. calle 12-40, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 3,
+  "fields": {
+   "dpi": "2000000225296",
+   "nombres": "Marvin José",
+   "apellidos": "Tut Martínez",
+   "telefonos": "5436-5564",
+   "email": "marvin.tut2@correo.com",
+   "direccion": "2a. calle 9-45, Aldea Chamil, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 4,
+  "fields": {
+   "dpi": "2000000330025",
+   "nombres": "Julia Mirna",
+   "apellidos": "Cruz García",
+   "telefonos": "4998-5279",
+   "email": "julia.cruz3@correo.com",
+   "direccion": "3a. calle 19-34, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 5,
+  "fields": {
+   "dpi": "2000000434754",
+   "nombres": "Juan Fernando",
+   "apellidos": "Xol Choc",
+   "telefonos": "5546-9379",
+   "email": "juan.xol4@correo.com",
+   "direccion": "2a. calle 13-74, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 6,
+  "fields": {
+   "dpi": "2000000539483",
+   "nombres": "Silvia Ana",
+   "apellidos": "Pacay Xol",
+   "telefonos": "4632-9821",
+   "email": "silvia.pacay5@correo.com",
+   "direccion": "11a. calle 7-47, Colonia Los Cedros, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 7,
+  "fields": {
+   "dpi": "2000000644212",
+   "nombres": "Carlos Víctor",
+   "apellidos": "Ical Cruz",
+   "telefonos": "4837-5920",
+   "email": "carlos.ical6@correo.com",
+   "direccion": "9a. calle 10-86, Colonia Los Cedros, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 8,
+  "fields": {
+   "dpi": "2000000748941",
+   "nombres": "Mónica Julia",
+   "apellidos": "Pacay Castillo",
+   "telefonos": "4296-7888",
+   "email": "monica.pacay7@correo.com",
+   "direccion": "11a. calle 13-87, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 9,
+  "fields": {
+   "dpi": "2000000853670",
+   "nombres": "Fernando Rodrigo",
+   "apellidos": "Castillo Caal",
+   "telefonos": "4411-5700",
+   "email": "fernando.castillo8@correo.com",
+   "direccion": "4a. calle 14-75, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 10,
+  "fields": {
+   "dpi": "2000000958399",
+   "nombres": "Mónica Claudia",
+   "apellidos": "Tzul Tzul",
+   "telefonos": "4623-8752",
+   "email": "monica.tzul9@correo.com",
+   "direccion": "12a. calle 6-85, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 11,
+  "fields": {
+   "dpi": "2000001063128",
+   "nombres": "Oscar Hugo",
+   "apellidos": "Tut Maquín",
+   "telefonos": "5195-4848",
+   "email": "oscar.tut10@correo.com",
+   "direccion": "11a. calle 10-29, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 12,
+  "fields": {
+   "dpi": "2000001167857",
+   "nombres": "Carmen María",
+   "apellidos": "López Ramírez",
+   "telefonos": "5725-2193",
+   "email": "carmen.lopez11@correo.com",
+   "direccion": "8a. calle 14-81, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 13,
+  "fields": {
+   "dpi": "2000001272586",
+   "nombres": "Jorge Byron",
+   "apellidos": "Pop Caal",
+   "telefonos": "4251-1090",
+   "email": "jorge.pop12@correo.com",
+   "direccion": "2a. calle 14-29, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 14,
+  "fields": {
+   "dpi": "2000001377315",
+   "nombres": "Lesbia Claudia",
+   "apellidos": "López Coy",
+   "telefonos": "4968-2988",
+   "email": "lesbia.lopez13@correo.com",
+   "direccion": "8a. calle 5-60, Aldea Chamil, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 15,
+  "fields": {
+   "dpi": "2000001482044",
+   "nombres": "Mario Fernando",
+   "apellidos": "Cruz Rax",
+   "telefonos": "5727-9270",
+   "email": "mario.cruz14@correo.com",
+   "direccion": "7a. calle 18-58, Zona 3, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 16,
+  "fields": {
+   "dpi": "2000001586773",
+   "nombres": "Wendy Claudia",
+   "apellidos": "Morales Rax",
+   "telefonos": "4960-5543",
+   "email": "wendy.morales15@correo.com",
+   "direccion": "9a. calle 16-81, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 17,
+  "fields": {
+   "dpi": "2000001691502",
+   "nombres": "Edwin Erick",
+   "apellidos": "Pérez Pacay",
+   "telefonos": "5340-5451",
+   "email": "edwin.perez16@correo.com",
+   "direccion": "6a. calle 11-70, Zona 2, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 18,
+  "fields": {
+   "dpi": "2000001796231",
+   "nombres": "Carmen Carmen",
+   "apellidos": "Ramírez Caal",
+   "telefonos": "4823-4505",
+   "email": "carmen.ramirez17@correo.com",
+   "direccion": "2a. calle 14-53, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 19,
+  "fields": {
+   "dpi": "2000001900960",
+   "nombres": "Mario Erick",
+   "apellidos": "Xol López",
+   "telefonos": "4952-7883",
+   "email": "mario.xol18@correo.com",
+   "direccion": "7a. calle 19-90, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 20,
+  "fields": {
+   "dpi": "2000002005689",
+   "nombres": "Ingrid Julia",
+   "apellidos": "Pop García",
+   "telefonos": "5405-7389",
+   "email": "ingrid.pop19@correo.com",
+   "direccion": "7a. calle 18-96, Aldea Chamil, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 21,
+  "fields": {
+   "dpi": "2000002110418",
+   "nombres": "Fernando Marvin",
+   "apellidos": "Pop Ramírez",
+   "telefonos": "5546-8956",
+   "email": "fernando.pop20@correo.com",
+   "direccion": "1a. calle 13-44, Colonia Los Cedros, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 22,
+  "fields": {
+   "dpi": "2000002215147",
+   "nombres": "Sandra Claudia",
+   "apellidos": "Yat González",
+   "telefonos": "4503-1444",
+   "email": "sandra.yat21@correo.com",
+   "direccion": "2a. calle 14-18, Colonia Santa Cruz, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 23,
+  "fields": {
+   "dpi": "2000002319876",
+   "nombres": "Miguel Luis",
+   "apellidos": "Morales Caal",
+   "telefonos": "5316-8449",
+   "email": "miguel.morales22@correo.com",
+   "direccion": "6a. calle 11-98, Colonia Los Cedros, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 24,
+  "fields": {
+   "dpi": "2000002424605",
+   "nombres": "Silvia Andrea",
+   "apellidos": "Morales Cucul",
+   "telefonos": "4581-1317",
+   "email": "silvia.morales23@correo.com",
+   "direccion": "12a. calle 18-7, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 25,
+  "fields": {
+   "dpi": "2000002529334",
+   "nombres": "Marvin Carlos",
+   "apellidos": "Rax Maquín",
+   "telefonos": "4872-1508",
+   "email": "marvin.rax24@correo.com",
+   "direccion": "4a. calle 7-3, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 26,
+  "fields": {
+   "dpi": "2000002634063",
+   "nombres": "Carmen Gloria",
+   "apellidos": "González Pop",
+   "telefonos": "4677-4571",
+   "email": "carmen.gonzalez25@correo.com",
+   "direccion": "8a. calle 9-99, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 27,
+  "fields": {
+   "dpi": "2000002738792",
+   "nombres": "Miguel Fernando",
+   "apellidos": "Ical Chen",
+   "telefonos": "4896-3683",
+   "email": "miguel.ical26@correo.com",
+   "direccion": "5a. calle 4-75, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 28,
+  "fields": {
+   "dpi": "2000002843521",
+   "nombres": "Patricia Ingrid",
+   "apellidos": "Tut Yat",
+   "telefonos": "5506-4249",
+   "email": "patricia.tut27@correo.com",
+   "direccion": "2a. calle 19-89, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 29,
+  "fields": {
+   "dpi": "2000002948250",
+   "nombres": "Juan Oscar",
+   "apellidos": "Bol Tut",
+   "telefonos": "4915-1672",
+   "email": "juan.bol28@correo.com",
+   "direccion": "6a. calle 18-55, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 30,
+  "fields": {
+   "dpi": "2000003052979",
+   "nombres": "Lucía Lesbia",
+   "apellidos": "Maquín Cruz",
+   "telefonos": "4969-7882",
+   "email": "lucia.maquin29@correo.com",
+   "direccion": "8a. calle 4-56, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 31,
+  "fields": {
+   "dpi": "2000003157708",
+   "nombres": "Erick Pedro",
+   "apellidos": "Xol Rodríguez",
+   "telefonos": "5730-9817",
+   "email": "erick.xol30@correo.com",
+   "direccion": "8a. calle 15-56, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 32,
+  "fields": {
+   "dpi": "2000003262437",
+   "nombres": "Silvia Mónica",
+   "apellidos": "Bol Ramírez",
+   "telefonos": "4385-8385",
+   "email": "silvia.bol31@correo.com",
+   "direccion": "4a. calle 15-73, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 33,
+  "fields": {
+   "dpi": "2000003367166",
+   "nombres": "Byron Víctor",
+   "apellidos": "García Pop",
+   "telefonos": "5286-8988",
+   "email": "byron.garcia32@correo.com",
+   "direccion": "4a. calle 12-34, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 34,
+  "fields": {
+   "dpi": "2000003471895",
+   "nombres": "Silvia Dalila",
+   "apellidos": "Pacay Ac",
+   "telefonos": "5669-1166",
+   "email": "silvia.pacay33@correo.com",
+   "direccion": "9a. calle 7-11, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 35,
+  "fields": {
+   "dpi": "2000003576624",
+   "nombres": "Selvin Walter",
+   "apellidos": "Coy Rax",
+   "telefonos": "4807-8800",
+   "email": "selvin.coy34@correo.com",
+   "direccion": "11a. calle 16-58, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 36,
+  "fields": {
+   "dpi": "2000003681353",
+   "nombres": "Lucía Patricia",
+   "apellidos": "Ramírez Caal",
+   "telefonos": "4413-7046",
+   "email": "lucia.ramirez35@correo.com",
+   "direccion": "8a. calle 18-68, Barrio El Calvario, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 37,
+  "fields": {
+   "dpi": "2000003786082",
+   "nombres": "Selvin Mario",
+   "apellidos": "Cruz Choc",
+   "telefonos": "5377-6023",
+   "email": "selvin.cruz36@correo.com",
+   "direccion": "5a. calle 8-16, Zona 4, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 38,
+  "fields": {
+   "dpi": "2000003890811",
+   "nombres": "Mónica Rosa",
+   "apellidos": "Chen Coy",
+   "telefonos": "4296-4545",
+   "email": "monica.chen37@correo.com",
+   "direccion": "12a. calle 16-36, Barrio Santo Domingo, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 39,
+  "fields": {
+   "dpi": "2000003995540",
+   "nombres": "Hugo Fernando",
+   "apellidos": "Castillo Hernández",
+   "telefonos": "4403-4727",
+   "email": "hugo.castillo38@correo.com",
+   "direccion": "6a. calle 6-39, Zona 1, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "personas.vendedor",
+  "pk": 40,
+  "fields": {
+   "dpi": "2000004100269",
+   "nombres": "Mirna Carmen",
+   "apellidos": "Morales López",
+   "telefonos": "4666-5786",
+   "email": "mirna.morales39@correo.com",
+   "direccion": "12a. calle 5-82, Colonia Santa Cruz, Cobán, Alta Verapaz",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 1,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.395885Z",
+   "nombre": "",
+   "contenido": "Los precios son muy buenos.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 2,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.396170Z",
+   "nombre": "Edwin López",
+   "contenido": "Excelente atención, volveré pronto.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 3,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.396323Z",
+   "nombre": "Fernando Pop",
+   "contenido": "Los precios son muy buenos.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 4,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.396467Z",
+   "nombre": "Jorge Ramírez",
+   "contenido": "Productos frescos y de calidad.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 5,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.396600Z",
+   "nombre": "Edwin Caal",
+   "contenido": "Hace falta más estacionamiento.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 6,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.396726Z",
+   "nombre": "",
+   "contenido": "El personal es muy amable.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 7,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.396861Z",
+   "nombre": "Claudia Xol",
+   "contenido": "Muy recomendable para la compra del mes.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 8,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.396986Z",
+   "nombre": "Oscar Ac",
+   "contenido": "Llegaron rápido con mi pedido.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 9,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.397113Z",
+   "nombre": "Jorge Cucul",
+   "contenido": "Hace falta más estacionamiento.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 10,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.397301Z",
+   "nombre": "Dalila Xol",
+   "contenido": "Buena variedad de productos.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 11,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.397484Z",
+   "nombre": "",
+   "contenido": "Excelente atención, volveré pronto.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 12,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.397610Z",
+   "nombre": "Rosa Martínez",
+   "contenido": "Hace falta más estacionamiento.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 13,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.397734Z",
+   "nombre": "Silvia Ramírez",
+   "contenido": "El personal es muy amable.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 14,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.397869Z",
+   "nombre": "Jorge Tut",
+   "contenido": "El personal es muy amable.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 15,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.397995Z",
+   "nombre": "Claudia Ac",
+   "contenido": "El personal es muy amable.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 16,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.398142Z",
+   "nombre": "",
+   "contenido": "Excelente atención, volveré pronto.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 17,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.398295Z",
+   "nombre": "Sandra Morales",
+   "contenido": "Me gustaría que ampliaran el horario.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 18,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.398428Z",
+   "nombre": "Marvin Bol",
+   "contenido": "Hace falta más estacionamiento.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 19,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.398578Z",
+   "nombre": "Miguel Tut",
+   "contenido": "Me gustaría que ampliaran el horario.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 20,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.398710Z",
+   "nombre": "Ingrid García",
+   "contenido": "Excelente atención, volveré pronto.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 21,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.398844Z",
+   "nombre": "",
+   "contenido": "El personal es muy amable.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 22,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.398972Z",
+   "nombre": "Walter González",
+   "contenido": "Muy recomendable para la compra del mes.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 23,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.399094Z",
+   "nombre": "Selvin Pérez",
+   "contenido": "Productos frescos y de calidad.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 24,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.399246Z",
+   "nombre": "Selvin Sacul",
+   "contenido": "Me gustaría que ampliaran el horario.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 25,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.399370Z",
+   "nombre": "Erick Cruz",
+   "contenido": "Siempre encuentro lo que necesito.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 26,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.399492Z",
+   "nombre": "",
+   "contenido": "Muy recomendable para la compra del mes.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 27,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.399618Z",
+   "nombre": "José Morales",
+   "contenido": "Siempre encuentro lo que necesito.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 28,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.399750Z",
+   "nombre": "Edwin Coy",
+   "contenido": "Buena variedad de productos.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 29,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.399890Z",
+   "nombre": "Henry Hernández",
+   "contenido": "Excelente atención, volveré pronto.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 30,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400016Z",
+   "nombre": "Edwin García",
+   "contenido": "El personal es muy amable.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 31,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400163Z",
+   "nombre": "",
+   "contenido": "Me gustaría que ampliaran el horario.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 32,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400291Z",
+   "nombre": "Mirna Cruz",
+   "contenido": "Excelente atención, volveré pronto.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 33,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400412Z",
+   "nombre": "Henry Morales",
+   "contenido": "Excelente atención, volveré pronto.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 34,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400532Z",
+   "nombre": "Edwin Chen",
+   "contenido": "Llegaron rápido con mi pedido.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 35,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400652Z",
+   "nombre": "Andrea Hernández",
+   "contenido": "Los precios son muy buenos.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 36,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400778Z",
+   "nombre": "",
+   "contenido": "Hace falta más estacionamiento.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 37,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.400906Z",
+   "nombre": "Silvia Rax",
+   "contenido": "El personal es muy amable.",
+   "activo": false
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 38,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.401041Z",
+   "nombre": "Julia Sacul",
+   "contenido": "Los precios son muy buenos.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 39,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.401188Z",
+   "nombre": "Silvia Cú",
+   "contenido": "Me gustaría que ampliaran el horario.",
+   "activo": true
+  }
+ },
+ {
+  "model": "inicio.comentario",
+  "pk": 40,
+  "fields": {
+   "fecha": "2026-12-01T02:19:50.401347Z",
+   "nombre": "Dalila López",
+   "contenido": "Productos frescos y de calidad.",
+   "activo": false
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 1,
+  "fields": {
+   "fecha": "2026-10-07T01:43:50.345914Z",
+   "cliente": 1,
+   "vendedor": 7
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 2,
+  "fields": {
+   "fecha": "2026-10-01T19:12:50.345914Z",
+   "cliente": 2,
+   "vendedor": 17
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 3,
+  "fields": {
+   "fecha": "2026-10-10T17:00:50.345914Z",
+   "cliente": 3,
+   "vendedor": 10
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 4,
+  "fields": {
+   "fecha": "2026-10-03T19:00:50.345914Z",
+   "cliente": 4,
+   "vendedor": 29
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 5,
+  "fields": {
+   "fecha": "2026-11-14T16:14:50.345914Z",
+   "cliente": 5,
+   "vendedor": 14
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 6,
+  "fields": {
+   "fecha": "2026-11-02T16:49:50.345914Z",
+   "cliente": 6,
+   "vendedor": 27
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 7,
+  "fields": {
+   "fecha": "2026-10-18T22:20:50.345914Z",
+   "cliente": 7,
+   "vendedor": 5
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 8,
+  "fields": {
+   "fecha": "2026-10-03T21:27:50.345914Z",
+   "cliente": 8,
+   "vendedor": 10
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 9,
+  "fields": {
+   "fecha": "2026-11-23T18:35:50.345914Z",
+   "cliente": 9,
+   "vendedor": 29
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 10,
+  "fields": {
+   "fecha": "2026-11-28T19:32:50.345914Z",
+   "cliente": 10,
+   "vendedor": 39
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 11,
+  "fields": {
+   "fecha": "2026-10-25T01:31:50.345914Z",
+   "cliente": 11,
+   "vendedor": 37
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 12,
+  "fields": {
+   "fecha": "2026-11-19T16:52:50.345914Z",
+   "cliente": 12,
+   "vendedor": 18
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 13,
+  "fields": {
+   "fecha": "2026-10-20T00:25:50.345914Z",
+   "cliente": 13,
+   "vendedor": 21
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 14,
+  "fields": {
+   "fecha": "2026-11-28T19:14:50.345914Z",
+   "cliente": 14,
+   "vendedor": 36
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 15,
+  "fields": {
+   "fecha": "2026-11-27T22:46:50.345914Z",
+   "cliente": 15,
+   "vendedor": 27
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 16,
+  "fields": {
+   "fecha": "2026-10-26T23:20:50.345914Z",
+   "cliente": 16,
+   "vendedor": 18
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 17,
+  "fields": {
+   "fecha": "2026-11-11T18:19:50.345914Z",
+   "cliente": 17,
+   "vendedor": 11
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 18,
+  "fields": {
+   "fecha": "2026-10-20T23:48:50.345914Z",
+   "cliente": 18,
+   "vendedor": 8
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 19,
+  "fields": {
+   "fecha": "2026-11-01T18:10:50.345914Z",
+   "cliente": 19,
+   "vendedor": 16
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 20,
+  "fields": {
+   "fecha": "2026-11-09T18:02:50.345914Z",
+   "cliente": 20,
+   "vendedor": 27
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 21,
+  "fields": {
+   "fecha": "2026-10-31T20:58:50.345914Z",
+   "cliente": 21,
+   "vendedor": 35
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 22,
+  "fields": {
+   "fecha": "2026-10-25T20:05:50.345914Z",
+   "cliente": 22,
+   "vendedor": 16
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 23,
+  "fields": {
+   "fecha": "2026-10-31T02:11:50.345914Z",
+   "cliente": 23,
+   "vendedor": 10
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 24,
+  "fields": {
+   "fecha": "2026-10-03T19:19:50.345914Z",
+   "cliente": 24,
+   "vendedor": 34
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 25,
+  "fields": {
+   "fecha": "2026-10-17T19:38:50.345914Z",
+   "cliente": 25,
+   "vendedor": 40
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 26,
+  "fields": {
+   "fecha": "2026-11-28T17:15:50.345914Z",
+   "cliente": 26,
+   "vendedor": 35
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 27,
+  "fields": {
+   "fecha": "2026-11-02T23:35:50.345914Z",
+   "cliente": 27,
+   "vendedor": 7
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 28,
+  "fields": {
+   "fecha": "2026-11-07T20:10:50.345914Z",
+   "cliente": 28,
+   "vendedor": 23
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 29,
+  "fields": {
+   "fecha": "2026-10-22T19:40:50.345914Z",
+   "cliente": 29,
+   "vendedor": 6
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 30,
+  "fields": {
+   "fecha": "2026-11-01T21:37:50.345914Z",
+   "cliente": 30,
+   "vendedor": 17
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 31,
+  "fields": {
+   "fecha": "2026-10-24T21:39:50.345914Z",
+   "cliente": 31,
+   "vendedor": 23
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 32,
+  "fields": {
+   "fecha": "2026-11-24T22:55:50.345914Z",
+   "cliente": 32,
+   "vendedor": 31
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 33,
+  "fields": {
+   "fecha": "2026-11-30T16:24:50.345914Z",
+   "cliente": 33,
+   "vendedor": 18
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 34,
+  "fields": {
+   "fecha": "2026-10-21T22:40:50.345914Z",
+   "cliente": 34,
+   "vendedor": 15
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 35,
+  "fields": {
+   "fecha": "2026-10-24T20:33:50.345914Z",
+   "cliente": 35,
+   "vendedor": 3
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 36,
+  "fields": {
+   "fecha": "2026-11-22T17:23:50.345914Z",
+   "cliente": 36,
+   "vendedor": 13
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 37,
+  "fields": {
+   "fecha": "2026-10-10T21:32:50.345914Z",
+   "cliente": 37,
+   "vendedor": 31
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 38,
+  "fields": {
+   "fecha": "2026-10-07T17:56:50.345914Z",
+   "cliente": 38,
+   "vendedor": 26
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 39,
+  "fields": {
+   "fecha": "2026-10-18T16:03:50.345914Z",
+   "cliente": 39,
+   "vendedor": 24
+  }
+ },
+ {
+  "model": "procedimientos.venta",
+  "pk": 40,
+  "fields": {
+   "fecha": "2026-10-22T17:59:50.345914Z",
+   "cliente": 40,
+   "vendedor": 2
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 1,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 1
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 2,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "22.00",
+   "producto": 31,
+   "venta": 1
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 3,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "34.00",
+   "producto": 29,
+   "venta": 1
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 4,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "21.00",
+   "producto": 5,
+   "venta": 2
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 5,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "11.00",
+   "producto": 26,
+   "venta": 2
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 6,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "17.50",
+   "producto": 32,
+   "venta": 2
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 7,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "9.50",
+   "producto": 6,
+   "venta": 3
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 8,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "12.50",
+   "producto": 16,
+   "venta": 3
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 9,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "11.00",
+   "producto": 8,
+   "venta": 3
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 10,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "13.50",
+   "producto": 38,
+   "venta": 4
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 11,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "10.00",
+   "producto": 28,
+   "venta": 4
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 12,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "10.00",
+   "producto": 20,
+   "venta": 4
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 13,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "11.50",
+   "producto": 11,
+   "venta": 5
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 14,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "12.50",
+   "producto": 16,
+   "venta": 5
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 15,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "8.50",
+   "producto": 12,
+   "venta": 5
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 16,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 6
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 17,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "21.50",
+   "producto": 3,
+   "venta": 6
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 18,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "22.00",
+   "producto": 15,
+   "venta": 6
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 19,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "18.00",
+   "producto": 17,
+   "venta": 7
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 20,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "13.50",
+   "producto": 38,
+   "venta": 7
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 21,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "6.50",
+   "producto": 13,
+   "venta": 7
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 22,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "19.50",
+   "producto": 10,
+   "venta": 8
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 23,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "21.00",
+   "producto": 5,
+   "venta": 8
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 24,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "3.00",
+   "producto": 4,
+   "venta": 8
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 25,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "10.00",
+   "producto": 20,
+   "venta": 9
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 26,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "11.00",
+   "producto": 26,
+   "venta": 9
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 27,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "5.00",
+   "producto": 18,
+   "venta": 9
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 28,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "8.50",
+   "producto": 21,
+   "venta": 10
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 29,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "19.00",
+   "producto": 39,
+   "venta": 10
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 30,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "18.00",
+   "producto": 17,
+   "venta": 10
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 31,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "5.00",
+   "producto": 18,
+   "venta": 11
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 32,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "4.00",
+   "producto": 37,
+   "venta": 11
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 33,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "21.50",
+   "producto": 3,
+   "venta": 11
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 34,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "17.50",
+   "producto": 32,
+   "venta": 12
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 35,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "9.50",
+   "producto": 6,
+   "venta": 12
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 36,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "22.00",
+   "producto": 31,
+   "venta": 12
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 37,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "11.50",
+   "producto": 11,
+   "venta": 13
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 38,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "36.00",
+   "producto": 22,
+   "venta": 13
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 39,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "23.00",
+   "producto": 27,
+   "venta": 13
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 40,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "8.50",
+   "producto": 21,
+   "venta": 14
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 41,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "18.00",
+   "producto": 17,
+   "venta": 14
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 42,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "11.00",
+   "producto": 8,
+   "venta": 14
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 43,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "16.00",
+   "producto": 24,
+   "venta": 15
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 44,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "7.50",
+   "producto": 40,
+   "venta": 15
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 45,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "17.50",
+   "producto": 32,
+   "venta": 15
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 46,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 16
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 47,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "34.00",
+   "producto": 29,
+   "venta": 16
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 48,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "17.50",
+   "producto": 32,
+   "venta": 16
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 49,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "15.00",
+   "producto": 36,
+   "venta": 17
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 50,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "23.00",
+   "producto": 27,
+   "venta": 17
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 51,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "9.50",
+   "producto": 6,
+   "venta": 17
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 52,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 18
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 53,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "19.00",
+   "producto": 33,
+   "venta": 18
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 54,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "5.00",
+   "producto": 18,
+   "venta": 18
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 55,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "25.00",
+   "producto": 25,
+   "venta": 19
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 56,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "6.50",
+   "producto": 13,
+   "venta": 19
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 57,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "19.00",
+   "producto": 39,
+   "venta": 19
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 58,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "8.50",
+   "producto": 1,
+   "venta": 20
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 59,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 20
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 60,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "10.00",
+   "producto": 20,
+   "venta": 20
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 61,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "15.00",
+   "producto": 36,
+   "venta": 21
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 62,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "6.00",
+   "producto": 35,
+   "venta": 21
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 63,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "25.00",
+   "producto": 25,
+   "venta": 21
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 64,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "23.00",
+   "producto": 27,
+   "venta": 22
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 65,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "21.50",
+   "producto": 3,
+   "venta": 22
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 66,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "8.50",
+   "producto": 21,
+   "venta": 22
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 67,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "19.00",
+   "producto": 33,
+   "venta": 23
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 68,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "13.50",
+   "producto": 38,
+   "venta": 23
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 69,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "36.00",
+   "producto": 22,
+   "venta": 23
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 70,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "19.50",
+   "producto": 10,
+   "venta": 24
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 71,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "23.00",
+   "producto": 27,
+   "venta": 24
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 72,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "21.00",
+   "producto": 5,
+   "venta": 24
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 73,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "9.50",
+   "producto": 6,
+   "venta": 25
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 74,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "36.00",
+   "producto": 22,
+   "venta": 25
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 75,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "6.00",
+   "producto": 35,
+   "venta": 25
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 76,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "12.50",
+   "producto": 16,
+   "venta": 26
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 77,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 26
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 78,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "22.00",
+   "producto": 15,
+   "venta": 26
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 79,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "10.00",
+   "producto": 20,
+   "venta": 27
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 80,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "7.00",
+   "producto": 2,
+   "venta": 27
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 81,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "21.50",
+   "producto": 3,
+   "venta": 27
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 82,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "12.50",
+   "producto": 16,
+   "venta": 28
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 83,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "18.00",
+   "producto": 34,
+   "venta": 28
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 84,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "23.00",
+   "producto": 27,
+   "venta": 28
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 85,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "12.50",
+   "producto": 16,
+   "venta": 29
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 86,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "17.50",
+   "producto": 32,
+   "venta": 29
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 87,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "13.50",
+   "producto": 38,
+   "venta": 29
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 88,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "8.50",
+   "producto": 1,
+   "venta": 30
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 89,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "12.50",
+   "producto": 30,
+   "venta": 30
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 90,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 30
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 91,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "10.00",
+   "producto": 28,
+   "venta": 31
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 92,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "18.00",
+   "producto": 17,
+   "venta": 31
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 93,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "12.50",
+   "producto": 30,
+   "venta": 31
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 94,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "4.00",
+   "producto": 37,
+   "venta": 32
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 95,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "15.00",
+   "producto": 23,
+   "venta": 32
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 96,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 32
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 97,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "3.00",
+   "producto": 4,
+   "venta": 33
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 98,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "19.00",
+   "producto": 39,
+   "venta": 33
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 99,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "17.50",
+   "producto": 32,
+   "venta": 33
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 100,
+  "fields": {
+   "cantidad": 1,
+   "precio_actual": "18.00",
+   "producto": 17,
+   "venta": 34
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 101,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "48.00",
+   "producto": 9,
+   "venta": 34
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 102,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "32.00",
+   "producto": 7,
+   "venta": 34
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 103,
+  "fields": {
+   "cantidad": 6,
+   "precio_actual": "48.00",
+   "producto": 9,
+   "venta": 35
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 104,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "9.50",
+   "producto": 6,
+   "venta": 35
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 105,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "13.50",
+   "producto": 19,
+   "venta": 35
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 106,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "16.00",
+   "producto": 24,
+   "venta": 36
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 107,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "18.00",
+   "producto": 34,
+   "venta": 36
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 108,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "19.00",
+   "producto": 33,
+   "venta": 36
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 109,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "36.00",
+   "producto": 22,
+   "venta": 37
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 110,
+  "fields": {
+   "cantidad": 3,
+   "precio_actual": "11.00",
+   "producto": 8,
+   "venta": 37
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 111,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "12.50",
+   "producto": 30,
+   "venta": 37
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 112,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "9.50",
+   "producto": 6,
+   "venta": 38
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 113,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "11.00",
+   "producto": 26,
+   "venta": 38
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 114,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "8.50",
+   "producto": 1,
+   "venta": 38
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 115,
+  "fields": {
+   "cantidad": 2,
+   "precio_actual": "13.50",
+   "producto": 38,
+   "venta": 39
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 116,
+  "fields": {
+   "cantidad": 4,
+   "precio_actual": "25.00",
+   "producto": 25,
+   "venta": 39
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 117,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "16.00",
+   "producto": 24,
+   "venta": 39
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 118,
+  "fields": {
+   "cantidad": 8,
+   "precio_actual": "7.50",
+   "producto": 40,
+   "venta": 40
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 119,
+  "fields": {
+   "cantidad": 5,
+   "precio_actual": "22.00",
+   "producto": 15,
+   "venta": 40
+  }
+ },
+ {
+  "model": "procedimientos.detalleventa",
+  "pk": 120,
+  "fields": {
+   "cantidad": 7,
+   "precio_actual": "21.00",
+   "producto": 5,
+   "venta": 40
+  }
+ }
+]

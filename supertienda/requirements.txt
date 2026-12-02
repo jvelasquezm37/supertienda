@@ -1,0 +1,11 @@
+Django>=6.1,<6.2
+django-admin-interface
+psycopg2-binary
+python-decouple
+dj-database-url
+whitenoise
+gunicorn
+requests
+Pillow
+xhtml2pdf
+lxml==6.2.0
