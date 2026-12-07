@@ -172,3 +172,7 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+# Imágenes de productos en Cloudinary (solo si existe CLOUDINARY_URL)
+if config('CLOUDINARY_URL', default=''):
+    INSTALLED_APPS += ['cloudinary_storage', 'cloudinary']
+    STORAGES['default'] = {'BACKEND': 'cloudinary_storage.storage.MediaCloudinaryStorage'}
