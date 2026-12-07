@@ -9,3 +9,5 @@ requests
 Pillow
 xhtml2pdf
 lxml==6.2.0
+cloudinary
+django-cloudinary-storage
